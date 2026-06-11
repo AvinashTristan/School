@@ -1,4 +1,4 @@
-# Avinash Singh
+# TRISTAN AVINASH
 
 *Animal Science student with animal handling, lab support, reception, and client-service strengths*
 
