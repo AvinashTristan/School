@@ -65,6 +65,7 @@ Compassionate and organized Animal Science Co-op student targeting the Veterinar
 ## Education
 
 - **Bachelor of Science - Animal Science Co-op**, Ontario Agricultural College, University of Guelph, expected Oct 2029; CGPA: 3.9/4.0.
+- **Future education goal:** Veterinary school / Doctor of Veterinary Medicine (DVM), planned 2028-2032.
 - **Relevant focus:** animal science, biology, welfare, lab preparation, scientific research, communication, and documentation.
 
 ## Additional Strengths
